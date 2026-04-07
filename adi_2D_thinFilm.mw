@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Worksheet>
+<Version major="2022" minor="2"/>
+<Label-Scheme value="2" prefix=""/>
+<View-Properties presentation="false" autoexpanding_sections="true" UserProfileName="Maple Default Profile" NumericFormat-ApplyInteger="true" NumericFormat-ApplyRational="true" NumericFormat-ApplyExponent="false" editable="true">
+</View-Properties>
+<MapleNet-Properties prettyprint="3" warnlevel="3" compactdisplay="false" preplot="" helpbrowser="standard" displayprecision="-1" echo="1" scientificx="true" unitattributes="&quot;fontweight&quot; = &quot;bold&quot;" imaginaryunit="I" longdelim="true" elisiontermsthreshold="10000" elisiondigitsafter="100" elisiondigitsbefore="100" plotdevice="inline" errorbreak="1" plotoptions="" plotdriver="opengl" quiet="false" elisiontermsbefore="100" elisiontermsafter="100" historytimestamp="false" screenwidth="79" indentamount="4" plotoutput="terminal" screenpixelheight="982" rtablesize="[10, 10]" useclientjvm="true" format="worksheet" labelwidth="20" postplot="" typesetting="extended" ansi="false" ansicolor="[]" elisiondigitsthreshold="10000" showassumed="1" ansilprint="false" trailingsemicolon="true" errorcursor="false" labelling="true" screenheight="25" prompt="&gt; " verboseproc="1" latexwidth="8.0" ShowLabels="true"/>
+<Styles>
+<Font name="Heading 1" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Warning" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Heading 4" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Line Printed Output" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Heading 2" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="16" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Inert Output" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[144,144,144]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Heading 3" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="true" opaque="false" readonly="false" size="14" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Diagnostic" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[40,120,40]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 1" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Input" background="[255,255,255]" bold="true" executable="true" family="Courier New" foreground="[120,0,14]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Text Output" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 2" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 3" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 4" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Ordered List 5" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Annotation Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Header and Footer" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="10" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="HyperlinkError" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Atomic Variable" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[175,0,175]" italic="true" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="HyperlinkWarning" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Dictionary Hyperlink" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[147,0,15]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="2D Math" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Bullet Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Plot" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Annotation Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="List Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Dash Item" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="2D Input" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Error" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Normal" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Caption Reference" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Code" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Maple Input Placeholder" background="[255,255,255]" bold="true" executable="true" family="Courier New" foreground="[200,0,200]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="true"/>
+<Font name="Equation Label" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Author" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Font name="Hyperlink" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,128,128]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" placeholder="false"/>
+<Font name="Caption Text" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" placeholder="false"/>
+<Layout name="Heading 1" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="4" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Warning" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 4" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Line Printed Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="any" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 2" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="2" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Maple Output" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.3" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 3" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Diagnostic" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="any" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Ordered List 1" alignment="left" bullet="numeric" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix=""/>
+<Layout name="Text Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="newline" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Ordered List 2" alignment="left" bullet="alphabetic" firstindent="0" leftmargin="36" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix=""/>
+<Layout name="Ordered List 3" alignment="left" bullet="roman" firstindent="0" leftmargin="72" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix=""/>
+<Layout name="Ordered List 4" alignment="left" bullet="ALPHABETIC" firstindent="0" leftmargin="108" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix=""/>
+<Layout name="Ordered List 5" alignment="left" bullet="ROMAN" firstindent="0" leftmargin="144" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="-1" bulletsuffix=""/>
+<Layout name="Annotation Title" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="12" spacebelow="12" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="HyperlinkError" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="HyperlinkWarning" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Bullet Item" alignment="left" bullet="dot" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Maple Plot" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="List Item" alignment="left" bullet="indent" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Dash Item" alignment="left" bullet="dash" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="3" spacebelow="3" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Error" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Title" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="12" spacebelow="12" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Normal" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Author" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="8" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Pencil-style name="Pencil 1" pen-color="[0,0,0]" pen-height="1.0" pen-width="1.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 2" pen-color="[0,0,255]" pen-height="1.0" pen-width="1.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 3" pen-color="[0,0,0]" pen-height="3.0" pen-width="3.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 4" pen-color="[0,0,255]" pen-height="3.0" pen-width="3.0" pen-opacity="1.0"/>
+<Pencil-style name="Pencil 5" pen-color="[255,0,0]" pen-height="5.0" pen-width="5.0" pen-opacity="1.0"/>
+<Highlighter-style name="Highlighter 5" pen-color="[255,255,0]" pen-height="48.0" pen-width="48.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 3" pen-color="[51,255,0]" pen-height="24.0" pen-width="24.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 4" pen-color="[0,255,255]" pen-height="32.0" pen-width="32.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 1" pen-color="[255,153,255]" pen-height="12.0" pen-width="8.0" pen-opacity="0.8"/>
+<Highlighter-style name="Highlighter 2" pen-color="[255,204,0]" pen-height="14.0" pen-width="14.0" pen-opacity="0.8"/>
+</Styles>
+<Startup-Code startupcode=""/>
+<Task-table>
+    <Task-category name="&lt;default&gt;"/>
+</Task-table>
+<Task/>
+<Group hide-input="false" labelreference="L1" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYqLUkjbWlHRiQ2JVEiZkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKiZjb2xvbmVxO0YnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGPS8lKXN0cmV0Y2h5R0Y9LyUqc3ltbWV0cmljR0Y9LyUobGFyZ2VvcEdGPS8lLm1vdmFibGVsaW1pdHNHRj0vJSdhY2NlbnRHRj0vJSdsc3BhY2VHUSwwLjI3Nzc3NzhlbUYnLyUncnNwYWNlR0ZMLUkobWZlbmNlZEdGJDYkLUYjNiQtRiw2JVEidUYnRi9GMkY5RjktRjY2LVEoJnNyYXJyO0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EmMC4wZW1GJy9GTkZlbi1JJW1zdXBHRiQ2JUZULUYjNiQtSSNtbkdGJDYkUSIzRidGOUY5LyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJy1GLDYjUSFGJy8lK2V4ZWN1dGFibGVHRj1GOQ==">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYqLUkjbWlHRiQ2JVEiZkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKiZjb2xvbmVxO0YnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGPS8lKXN0cmV0Y2h5R0Y9LyUqc3ltbWV0cmljR0Y9LyUobGFyZ2VvcEdGPS8lLm1vdmFibGVsaW1pdHNHRj0vJSdhY2NlbnRHRj0vJSdsc3BhY2VHUSwwLjI3Nzc3NzhlbUYnLyUncnNwYWNlR0ZMLUkobWZlbmNlZEdGJDYkLUYjNiQtRiw2JVEidUYnRi9GMkY5RjktRjY2LVEoJnNyYXJyO0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EmMC4wZW1GJy9GTkZlbi1JJW1zdXBHRiQ2JUZULUYjNiQtSSNtbkdGJDYkUSIzRidGOUY5LyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJy1GLDYjUSFGJy8lK2V4ZWN1dGFibGVHRj1GOQ==</Equation></Text-field>
+</Input>
+<Output><Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYoLUkjbWlHRiQ2JVEiZkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKSZBc3NpZ247RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiw2JVEidUYnRi9GMi1GNjYtUSYmbWFwO0YnRjlGO0Y+L0ZBRjFGQkZERkZGSEZKRk0tSSVtc3VwR0YkNiVGTy1JI21uR0YkNiRRIjNGJ0Y5LyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJ0Y5">LV9JLFR5cGVzZXR0aW5nRzYkJSpwcm90ZWN0ZWRHSShfc3lzbGliRzYiSSxtcHJpbnRzbGFzaEdGKDYkNyM+SSJmR0YoZio2I0kidUdGKEYoNiRJKW9wZXJhdG9yR0YoSSZhcnJvd0dGKEYoKiQ5JCIiJEYoRihGKDcjRi4=</Equation></Text-field>
+</Output>
+</Group>
+<Group hide-input="false" labelreference="L2" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYyLUkjbWlHRiQ2JVEjcGlGJy8lJ2l0YWxpY0dRJmZhbHNlRicvJSxtYXRodmFyaWFudEdRJ25vcm1hbEYnLUkjbW9HRiQ2LVEqJmNvbG9uZXE7RidGMi8lJmZlbmNlR0YxLyUqc2VwYXJhdG9yR0YxLyUpc3RyZXRjaHlHRjEvJSpzeW1tZXRyaWNHRjEvJShsYXJnZW9wR0YxLyUubW92YWJsZWxpbWl0c0dGMS8lJ2FjY2VudEdGMS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkktSShtZmVuY2VkR0YkNiQtRiM2JC1GLDYlUSJoRidGL0YyRjJGMi1GNjYtUSgmc3JhcnI7RidGMkY5RjtGPUY/RkFGQ0ZFRkdGSi1JI21uR0YkNiRRIjFGJ0YyLUY2Ni1RIi9GJ0YyRjlGOy9GPlEldHJ1ZUYnRj9GQUZDRkUvRkhRLDAuMTY2NjY2N2VtRicvRktGW28tRiw2JVEkZXBzRidGL0YyLUY2Ni1RIipGJ0YyRjlGO0Y9Rj9GQUZDRkVGam5GXG8tRk02JC1GIzYmRl1vRmVuRlFGMkYyLUY2Ni1RIl5GJ0YyRjlGO0Y9Rj9GQUZDRkUvRkhRLDAuMTExMTExMWVtRicvRktGW3AtRlg2JFEiM0YnRjJGYG8tRk02JC1GIzYoRlctRjY2LVEqJnVtaW51czA7RidGMkY5RjtGPUY/RkFGQ0ZFL0ZIUSwwLjIyMjIyMjJlbUYnL0ZLRmhwRl1vRmVuRlFGMkYyLUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGMUYy">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYyLUkjbWlHRiQ2JVEjcGlGJy8lJ2l0YWxpY0dRJmZhbHNlRicvJSxtYXRodmFyaWFudEdRJ25vcm1hbEYnLUkjbW9HRiQ2LVEqJmNvbG9uZXE7RidGMi8lJmZlbmNlR0YxLyUqc2VwYXJhdG9yR0YxLyUpc3RyZXRjaHlHRjEvJSpzeW1tZXRyaWNHRjEvJShsYXJnZW9wR0YxLyUubW92YWJsZWxpbWl0c0dGMS8lJ2FjY2VudEdGMS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkktSShtZmVuY2VkR0YkNiQtRiM2JC1GLDYlUSJoRidGL0YyRjJGMi1GNjYtUSgmc3JhcnI7RidGMkY5RjtGPUY/RkFGQ0ZFRkdGSi1JI21uR0YkNiRRIjFGJ0YyLUY2Ni1RIi9GJ0YyRjlGOy9GPlEldHJ1ZUYnRj9GQUZDRkUvRkhRLDAuMTY2NjY2N2VtRicvRktGW28tRiw2JVEkZXBzRidGL0YyLUY2Ni1RIipGJ0YyRjlGO0Y9Rj9GQUZDRkVGam5GXG8tRk02JC1GIzYmRl1vRmVuRlFGMkYyLUY2Ni1RIl5GJ0YyRjlGO0Y9Rj9GQUZDRkUvRkhRLDAuMTExMTExMWVtRicvRktGW3AtRlg2JFEiM0YnRjJGYG8tRk02JC1GIzYoRlctRjY2LVEqJnVtaW51czA7RidGMkY5RjtGPUY/RkFGQ0ZFL0ZIUSwwLjIyMjIyMjJlbUYnL0ZLRmhwRl1vRmVuRlFGMkYyLUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGMUYy</Equation></Text-field>
+</Input>
+<Output><Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYoLUkjbWlHRiQ2JVEjcGlGJy8lJ2l0YWxpY0dRJmZhbHNlRicvJSxtYXRodmFyaWFudEdRJ25vcm1hbEYnLUkjbW9HRiQ2LVEpJkFzc2lnbjtGJ0YyLyUmZmVuY2VHRjEvJSpzZXBhcmF0b3JHRjEvJSlzdHJldGNoeUdGMS8lKnN5bW1ldHJpY0dGMS8lKGxhcmdlb3BHRjEvJS5tb3ZhYmxlbGltaXRzR0YxLyUnYWNjZW50R0YxLyUnbHNwYWNlR1EsMC4yNzc3Nzc4ZW1GJy8lJ3JzcGFjZUdGSS1GLDYlUSJoRicvRjBRJXRydWVGJy9GM1EnaXRhbGljRictRjY2LVEmJm1hcDtGJ0YyRjlGOy9GPkZQRj9GQUZDRkVGR0ZKLUkmbWZyYWNHRiQ2KC1GIzYmLUklbXN1cEdGJDYlLUYsNiVRJGVwc0YnRk9GUS1JI21uR0YkNiRRIjNGJ0YyLyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJy1GNjYtUScmc2RvdDtGJ0YyRjlGO0Y9Rj9GQUZDRkUvRkhRJjAuMGVtRicvRktGZ28tSShtZmVuY2VkR0YkNiQtRiM2Ji1GXW82JFEiMUYnRjItRjY2LVEoJm1pbnVzO0YnRjJGOUY7Rj1GP0ZBRkNGRS9GSFEsMC4yMjIyMjIyZW1GJy9GS0ZlcC1GWDYoRmluRkwvJS5saW5ldGhpY2tuZXNzR0ZgcC8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0ZdcS8lKWJldmVsbGVkR0YxRjJGMkYyLUYjNiZGaW5GY28tRmduNiVGTEZcb0Zgb0YyRmlwRltxRl5xRmBxRjI=">LV9JLFR5cGVzZXR0aW5nRzYkJSpwcm90ZWN0ZWRHSShfc3lzbGliRzYiSSxtcHJpbnRzbGFzaEdGKDYkNyM+SSNwaUdGKGYqNiNJImhHRihGKDYkSSlvcGVyYXRvckdGKEkmYXJyb3dHRihGKCoqSSRlcHNHRighIiJGNSIiJDkkISIkLCYiIiJGOyomRjVGO0Y4RjZGNkY7RihGKEYoNyNGLg==</Equation></Text-field>
+</Output>
+</Group>
+<Group hide-input="false" labelreference="L3" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYpLUkjbWlHRiQ2JVEiQUYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKiZjb2xvbmVxO0YnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGPS8lKXN0cmV0Y2h5R0Y9LyUqc3ltbWV0cmljR0Y9LyUobGFyZ2VvcEdGPS8lLm1vdmFibGVsaW1pdHNHRj0vJSdhY2NlbnRHRj0vJSdsc3BhY2VHUSwwLjI3Nzc3NzhlbUYnLyUncnNwYWNlR0ZMLUkmbWZyYWNHRiQ2KC1JI21uR0YkNiRRIjFGJ0Y5LUYjNiUtRiw2JVEjZHhGJ0YvRjJGL0YyLyUubGluZXRoaWNrbmVzc0dGVS8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0Zpbi8lKWJldmVsbGVkR0Y9LUY2Ni1RJyZzZG90O0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EmMC4wZW1GJy9GTkZiby1JKG1mZW5jZWRHRiQ2JC1GIzYrLUZQNigtRiM2Jy1GLDYlUSJmRidGL0YyLUZlbzYkLUYjNictRlA2KEZSLUYjNiUtRlM2JFEiMkYnRjlGL0YyRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNictRiw2JVEjdTBGJ0YvRjItRjY2LVEiK0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZmcS1GLDYlUSR1eHBGJ0YvRjIvJStleGVjdXRhYmxlR0Y9RjlGOUZbckY5RjktRiw2I1EhRidGW3JGOUZWRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNjItRjY2LVEqJnVtaW51czA7RidGOUY7Rj5GQEZCRkRGRkZIRmVxRmdxLUYsNiVRI3BpRicvRjBGPUY5LUZlbzYkLUYjNiVGaHFGW3JGOUY5RmJxLUZQNigtRmVvNiQtRiM2Ky1GLDYlUSV1eHBwRidGL0YyLUY2Ni1RKCZtaW51cztGJ0Y5RjtGPkZARkJGREZGRkhGZXFGZ3FGaHBGXm9GaHFGYnFGX3FGW3JGOUY5LUYjNiUtSSVtc3VwR0YkNiVGWEZmcC8lMXN1cGVyc2NyaXB0c2hpZnRHUSIwRidGL0YyRmVuRmduRmpuRlxvRmJxLUZQNigtRmVvNiQtRiM2Ky1GLDYlUSZ1eHB5cEYnRi9GMkZoc0ZocEZeb0ZocUZicS1GLDYlUSZ1eHB5bUYnRi9GMkZbckY5RjktRiM2JS1GXnQ2JS1GLDYlUSNkeUYnRi9GMkZmcEZgdEYvRjJGZW5GZ25Gam5GXG9GYnFGZ3ItRmVvNiQtRiM2JUZfcUZbckY5RjlGaHMtRlA2KC1GZW82JC1GIzYrRmhxRmhzRmhwRl5vRl9xRmJxLUYsNiVRJHV4bUYnRi9GMkZbckY5RjlGW3RGZW5GZ25Gam5GXG9GaHMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJHV5cEYnRi9GMkZoc0ZocEZeb0ZfcUZicS1GLDYlUSR1eW1GJ0YvRjJGW3JGOUY5Rl91RmVuRmduRmpuRlxvRltyRjlGOUZocy1GUDYoLUYjNiZGXXAtRmVvNiQtRiM2J0ZkcEZeby1GZW82JC1GIzYoLUY2Ni1RIn5GJ0Y5RjtGPkZARkJGREZGRkhGYW9GY29GX3FGYnFGYHZGW3JGOUY5RltyRjlGOUZbckY5RlZGZW5GZ25Gam5GXG9GXm8tRmVvNiQtRiM2MkZkckZnckZmdUZicUZqdUZicUZjdkZicUZnci1GZW82JC1GIzYlRmB2RltyRjlGOUZocy1GUDYoLUZlbzYkLUYjNitGX3FGaHNGaHBGXm9GYHZGYnEtRiw2JVEldXhtbUYnRi9GMkZbckY5RjlGW3RGZW5GZ25Gam5GXG9GaHMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJnV4bXlwRidGL0YyRmhzRmhwRl5vRmB2RmJxLUYsNiVRJnV4bXltRidGL0YyRltyRjlGOUZfdUZlbkZnbkZqbkZcb0ZbckY5RjlGW3JGOUY5RltyRjk=">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYpLUkjbWlHRiQ2JVEiQUYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKiZjb2xvbmVxO0YnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGPS8lKXN0cmV0Y2h5R0Y9LyUqc3ltbWV0cmljR0Y9LyUobGFyZ2VvcEdGPS8lLm1vdmFibGVsaW1pdHNHRj0vJSdhY2NlbnRHRj0vJSdsc3BhY2VHUSwwLjI3Nzc3NzhlbUYnLyUncnNwYWNlR0ZMLUkmbWZyYWNHRiQ2KC1JI21uR0YkNiRRIjFGJ0Y5LUYjNiUtRiw2JVEjZHhGJ0YvRjJGL0YyLyUubGluZXRoaWNrbmVzc0dGVS8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0Zpbi8lKWJldmVsbGVkR0Y9LUY2Ni1RJyZzZG90O0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EmMC4wZW1GJy9GTkZiby1JKG1mZW5jZWRHRiQ2JC1GIzYrLUZQNigtRiM2Jy1GLDYlUSJmRidGL0YyLUZlbzYkLUYjNictRlA2KEZSLUYjNiUtRlM2JFEiMkYnRjlGL0YyRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNictRiw2JVEjdTBGJ0YvRjItRjY2LVEiK0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZmcS1GLDYlUSR1eHBGJ0YvRjIvJStleGVjdXRhYmxlR0Y9RjlGOUZbckY5RjktRiw2I1EhRidGW3JGOUZWRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNjItRjY2LVEqJnVtaW51czA7RidGOUY7Rj5GQEZCRkRGRkZIRmVxRmdxLUYsNiVRI3BpRicvRjBGPUY5LUZlbzYkLUYjNiVGaHFGW3JGOUY5RmJxLUZQNigtRmVvNiQtRiM2Ky1GLDYlUSV1eHBwRidGL0YyLUY2Ni1RKCZtaW51cztGJ0Y5RjtGPkZARkJGREZGRkhGZXFGZ3FGaHBGXm9GaHFGYnFGX3FGW3JGOUY5LUYjNiUtSSVtc3VwR0YkNiVGWEZmcC8lMXN1cGVyc2NyaXB0c2hpZnRHUSIwRidGL0YyRmVuRmduRmpuRlxvRmJxLUZQNigtRmVvNiQtRiM2Ky1GLDYlUSZ1eHB5cEYnRi9GMkZoc0ZocEZeb0ZocUZicS1GLDYlUSZ1eHB5bUYnRi9GMkZbckY5RjktRiM2JS1GXnQ2JS1GLDYlUSNkeUYnRi9GMkZmcEZgdEYvRjJGZW5GZ25Gam5GXG9GYnFGZ3ItRmVvNiQtRiM2JUZfcUZbckY5RjlGaHMtRlA2KC1GZW82JC1GIzYrRmhxRmhzRmhwRl5vRl9xRmJxLUYsNiVRJHV4bUYnRi9GMkZbckY5RjlGW3RGZW5GZ25Gam5GXG9GaHMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJHV5cEYnRi9GMkZoc0ZocEZeb0ZfcUZicS1GLDYlUSR1eW1GJ0YvRjJGW3JGOUY5Rl91RmVuRmduRmpuRlxvRltyRjlGOUZocy1GUDYoLUYjNiZGXXAtRmVvNiQtRiM2J0ZkcEZeby1GZW82JC1GIzYoLUY2Ni1RIn5GJ0Y5RjtGPkZARkJGREZGRkhGYW9GY29GX3FGYnFGYHZGW3JGOUY5RltyRjlGOUZbckY5RlZGZW5GZ25Gam5GXG9GXm8tRmVvNiQtRiM2MkZkckZnckZmdUZicUZqdUZicUZjdkZicUZnci1GZW82JC1GIzYlRmB2RltyRjlGOUZocy1GUDYoLUZlbzYkLUYjNitGX3FGaHNGaHBGXm9GYHZGYnEtRiw2JVEldXhtbUYnRi9GMkZbckY5RjlGW3RGZW5GZ25Gam5GXG9GaHMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJnV4bXlwRidGL0YyRmhzRmhwRl5vRmB2RmJxLUYsNiVRJnV4bXltRidGL0YyRltyRjlGOUZfdUZlbkZnbkZqbkZcb0ZbckY5RjlGW3JGOUY5RltyRjk=</Equation></Text-field>
+</Input>
+<Output><Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYmLUkjbWlHRiQ2JVEiQUYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKSZBc3NpZ247RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtSSZtZnJhY0dGJDYoLUYjNiYtRlA2KC1GIzYmLUklbXN1cEdGJDYlLUkobWZlbmNlZEdGJDYkLUYjNiYtRlA2KC1GLDYlUSN1MEYnRi9GMi1JI21uR0YkNiRRIjJGJ0Y5LyUubGluZXRoaWNrbmVzc0dRIjFGJy8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0Zoby8lKWJldmVsbGVkR0Y9LUY2Ni1RJyZwbHVzO0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZhcC1GUDYoLUYsNiVRJHV4cEYnRi9GMkZfb0Zjb0Zmb0Zpb0ZbcEY5RjktRmBvNiRRIjNGJ0Y5LyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJy1GNjYtUTEmSW52aXNpYmxlVGltZXM7RidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSYwLjBlbUYnL0ZORmJxLUZmbjYkLUYjNi8tRjY2LVEqJnVtaW51czA7RidGOUY7Rj5GQEZCRkRGRkZIRmBwRmJwLUZQNigtRiM2Ji1GWTYlLUYsNiVRJGVwc0YnRi9GMkZfb0ZbcUZecS1GZm42JC1GIzYmLUZgbzYkRmVvRjktRjY2LVEoJm1pbnVzO0YnRjlGO0Y+RkBGQkZERkZGSEZgcEZicC1GUDYoRmFyRmVwRmNvRmZvRmlvRltwRjlGOUY5LUZZNiVGZXBGaHBGW3FGY29GZm9GaW9GW3BGXXAtRlA2KC1GIzYoLUYsNiVRJXV4cHBGJ0YvRjJGanItRiM2JkZfb0ZecUZlcEY5Rl1wRlxvRjktRlk2JS1GLDYlUSNkeEYnRi9GMkZfb0ZbcUZjb0Zmb0Zpb0ZbcEZdcC1GUDYoLUYjNigtRiw2JVEmdXhweXBGJ0YvRjJGanJGaHNGXXAtRiw2JVEmdXhweW1GJ0YvRjJGOS1GWTYlLUYsNiVRI2R5RidGL0YyRl9vRltxRmNvRmZvRmlvRltwRl1wLUZQNigtRiM2JkZfckZecS1GZm42JC1GIzYmRmhyRmpyLUZQNihGYXJGXG9GY29GZm9GaW9GW3BGOUY5RjktRlk2JUZcb0ZocEZbcUZjb0Zmb0Zpb0ZbcEZqci1GUDYoLUYjNihGZXBGanItRiM2JkZfb0ZecUZcb0Y5Rl1wLUYsNiVRJHV4bUYnRi9GMkY5RmpzRmNvRmZvRmlvRltwRmpyLUZQNigtRiM2KC1GLDYlUSR1eXBGJ0YvRjJGanJGXnZGXXAtRiw2JVEkdXltRidGL0YyRjlGaXRGY29GZm9GaW9GW3BGOUY5RjlGXHRGY29GZm9GaW9GW3BGanItRlA2KC1GIzYmLUZZNiUtRmZuNiQtRiM2JkZqbkZdcC1GUDYoRmB2Rl9vRmNvRmZvRmlvRltwRjlGOUZocEZbcUZecS1GZm42JC1GIzYvRmhxRl51Rl1wRmp1Rl1wRmN2Rl1wLUZQNigtRiM2JkZfckZecS1GZm42JC1GIzYmRmhyRmpyLUZQNihGYXJGYHZGY29GZm9GaW9GW3BGOUY5RjktRlk2JUZgdkZocEZbcUZjb0Zmb0Zpb0ZbcEZqci1GUDYoLUYjNihGXG9GanItRiM2JkZfb0ZecUZgdkY5Rl1wLUYsNiVRJXV4bW1GJ0YvRjJGOUZqc0Zjb0Zmb0Zpb0ZbcEZqci1GUDYoLUYjNigtRiw2JVEmdXhteXBGJ0YvRjJGanJGXXlGXXAtRiw2JVEmdXhteW1GJ0YvRjJGOUZpdEZjb0Zmb0Zpb0ZbcEY5RjlGOUZcdEZjb0Zmb0Zpb0ZbcEY5Rlx0RmNvRmZvRmlvRltwRjk=">LV9JLFR5cGVzZXR0aW5nRzYkJSpwcm90ZWN0ZWRHSShfc3lzbGliRzYiSSxtcHJpbnRzbGFzaEdGKDYkNyM+SSJBR0YoKiZJI2R4R0YoISIiLCYqKCwmSSN1MEdGKCMiIiIiIiNJJHV4cEdGKEY1IiIkRi9GMCwuKihJJGVwc0dGKEY3RjghIiQsJkY2RjYqJkY8RjZGOEYwRjBGNkYwKiYsKEkldXhwcEdGKEY2RjghIiNGNEY2RjZGL0ZDRjYqJiwoSSZ1eHB5cEdGKEY2RjhGQ0kmdXhweW1HRihGNkY2SSNkeUdGKEZDRjYqKEY8RjdGNEY9LCZGNkY2KiZGPEY2RjRGMEYwRjZGNiomLChGOEY2RjRGQ0kkdXhtR0YoRjZGNkYvRkNGMComLChJJHV5cEdGKEY2RjRGQ0kkdXltR0YoRjZGNkZIRkNGMEY2RjYqKCwmRjRGNUZORjVGOUYvRjAsLkZJRjBGTEY2Rk9GNiooRjxGN0ZORj0sJkY2RjYqJkY8RjZGTkYwRjBGNkY2KiYsKEY0RjZGTkZDSSV1eG1tR0YoRjZGNkYvRkNGMComLChJJnV4bXlwR0YoRjZGTkZDSSZ1eG15bUdGKEY2RjZGSEZDRjBGNkYwRjY3I0Yu</Equation></Text-field>
+</Output>
+</Group>
+<Group hide-input="false" labelreference="L4" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYpLUkjbWlHRiQ2JVEiQkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKiZjb2xvbmVxO0YnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGPS8lKXN0cmV0Y2h5R0Y9LyUqc3ltbWV0cmljR0Y9LyUobGFyZ2VvcEdGPS8lLm1vdmFibGVsaW1pdHNHRj0vJSdhY2NlbnRHRj0vJSdsc3BhY2VHUSwwLjI3Nzc3NzhlbUYnLyUncnNwYWNlR0ZMLUkmbWZyYWNHRiQ2KC1JI21uR0YkNiRRIjFGJ0Y5LUYjNiUtRiw2JVEjZHlGJ0YvRjJGL0YyLyUubGluZXRoaWNrbmVzc0dGVS8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0Zpbi8lKWJldmVsbGVkR0Y9LUY2Ni1RJyZzZG90O0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EmMC4wZW1GJy9GTkZiby1JKG1mZW5jZWRHRiQ2JC1GIzYrLUZQNigtRiM2Ji1GLDYlUSJmRidGL0YyLUZlbzYkLUYjNictRlA2KEZSLUYjNiUtRlM2JFEiMkYnRjlGL0YyRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNictRiw2JVEjdTBGJ0YvRjItRjY2LVEiK0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZmcS1GLDYlUSR1eXBGJ0YvRjIvJStleGVjdXRhYmxlR0Y9RjlGOUZbckY5RjlGW3JGOUZWRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNjItRjY2LVEqJnVtaW51czA7RidGOUY7Rj5GQEZCRkRGRkZIRmVxRmdxLUYsNiVRI3BpRicvRjBGPUY5LUZlbzYkLUYjNiVGaHFGW3JGOUY5RmJxLUZQNigtRmVvNiQtRiM2Ky1GLDYlUSZ1eHB5cEYnRi9GMi1GNjYtUSgmbWludXM7RidGOUY7Rj5GQEZCRkRGRkZIRmVxRmdxRmhwRl5vRmhxRmJxLUYsNiVRJnV4bXlwRidGL0YyRltyRjlGOS1GIzYlLUklbXN1cEdGJDYlLUYsNiVRI2R4RidGL0YyRmZwLyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJ0YvRjJGZW5GZ25Gam5GXG9GYnEtRlA2KC1GZW82JC1GIzYrLUYsNiVRJXV5cHBGJ0YvRjJGZXNGaHBGXm9GaHFGYnFGX3FGW3JGOUY5LUYjNiUtRl50NiVGWEZmcEZjdEYvRjJGZW5GZ25Gam5GXG9GYnFGZHItRmVvNiQtRiM2JUZfcUZbckY5RjlGZXMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJHV4cEYnRi9GMkZlc0ZocEZeb0ZfcUZicS1GLDYlUSR1eG1GJ0YvRjJGW3JGOUY5Rlt0RmVuRmduRmpuRlxvRmVzLUZQNigtRmVvNiQtRiM2K0ZocUZlc0ZocEZeb0ZfcUZicS1GLDYlUSR1eW1GJ0YvRjJGW3JGOUY5Rl91RmVuRmduRmpuRlxvRltyRjlGOUZlcy1GUDYoLUYjNiZGXXAtRmVvNiQtRiM2J0ZkcEZeby1GZW82JC1GIzYnRl9xRmJxRml2RltyRjlGOUZbckY5RjlGW3JGOUZWRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNjJGYXJGZHJGY3VGYnFGZ3VGYnFGY3ZGYnFGZHItRmVvNiQtRiM2JUZpdkZbckY5RjlGZXMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJnV4cHltRidGL0YyRmVzRmhwRl5vRml2RmJxLUYsNiVRJnV4bXltRidGL0YyRltyRjlGOUZbdEZlbkZnbkZqbkZcb0Zlcy1GUDYoLUZlbzYkLUYjNitGX3FGZXNGaHBGXm9GaXZGYnEtRiw2JVEldXltbUYnRi9GMkZbckY5RjlGX3VGZW5GZ25Gam5GXG9GW3JGOUY5RltyRjlGOUZbckY5">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYpLUkjbWlHRiQ2JVEiQkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKiZjb2xvbmVxO0YnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGPS8lKXN0cmV0Y2h5R0Y9LyUqc3ltbWV0cmljR0Y9LyUobGFyZ2VvcEdGPS8lLm1vdmFibGVsaW1pdHNHRj0vJSdhY2NlbnRHRj0vJSdsc3BhY2VHUSwwLjI3Nzc3NzhlbUYnLyUncnNwYWNlR0ZMLUkmbWZyYWNHRiQ2KC1JI21uR0YkNiRRIjFGJ0Y5LUYjNiUtRiw2JVEjZHlGJ0YvRjJGL0YyLyUubGluZXRoaWNrbmVzc0dGVS8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0Zpbi8lKWJldmVsbGVkR0Y9LUY2Ni1RJyZzZG90O0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EmMC4wZW1GJy9GTkZiby1JKG1mZW5jZWRHRiQ2JC1GIzYrLUZQNigtRiM2Ji1GLDYlUSJmRidGL0YyLUZlbzYkLUYjNictRlA2KEZSLUYjNiUtRlM2JFEiMkYnRjlGL0YyRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNictRiw2JVEjdTBGJ0YvRjItRjY2LVEiK0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZmcS1GLDYlUSR1eXBGJ0YvRjIvJStleGVjdXRhYmxlR0Y9RjlGOUZbckY5RjlGW3JGOUZWRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNjItRjY2LVEqJnVtaW51czA7RidGOUY7Rj5GQEZCRkRGRkZIRmVxRmdxLUYsNiVRI3BpRicvRjBGPUY5LUZlbzYkLUYjNiVGaHFGW3JGOUY5RmJxLUZQNigtRmVvNiQtRiM2Ky1GLDYlUSZ1eHB5cEYnRi9GMi1GNjYtUSgmbWludXM7RidGOUY7Rj5GQEZCRkRGRkZIRmVxRmdxRmhwRl5vRmhxRmJxLUYsNiVRJnV4bXlwRidGL0YyRltyRjlGOS1GIzYlLUklbXN1cEdGJDYlLUYsNiVRI2R4RidGL0YyRmZwLyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJ0YvRjJGZW5GZ25Gam5GXG9GYnEtRlA2KC1GZW82JC1GIzYrLUYsNiVRJXV5cHBGJ0YvRjJGZXNGaHBGXm9GaHFGYnFGX3FGW3JGOUY5LUYjNiUtRl50NiVGWEZmcEZjdEYvRjJGZW5GZ25Gam5GXG9GYnFGZHItRmVvNiQtRiM2JUZfcUZbckY5RjlGZXMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJHV4cEYnRi9GMkZlc0ZocEZeb0ZfcUZicS1GLDYlUSR1eG1GJ0YvRjJGW3JGOUY5Rlt0RmVuRmduRmpuRlxvRmVzLUZQNigtRmVvNiQtRiM2K0ZocUZlc0ZocEZeb0ZfcUZicS1GLDYlUSR1eW1GJ0YvRjJGW3JGOUY5Rl91RmVuRmduRmpuRlxvRltyRjlGOUZlcy1GUDYoLUYjNiZGXXAtRmVvNiQtRiM2J0ZkcEZeby1GZW82JC1GIzYnRl9xRmJxRml2RltyRjlGOUZbckY5RjlGW3JGOUZWRmVuRmduRmpuRlxvRl5vLUZlbzYkLUYjNjJGYXJGZHJGY3VGYnFGZ3VGYnFGY3ZGYnFGZHItRmVvNiQtRiM2JUZpdkZbckY5RjlGZXMtRlA2KC1GZW82JC1GIzYrLUYsNiVRJnV4cHltRidGL0YyRmVzRmhwRl5vRml2RmJxLUYsNiVRJnV4bXltRidGL0YyRltyRjlGOUZbdEZlbkZnbkZqbkZcb0Zlcy1GUDYoLUZlbzYkLUYjNitGX3FGZXNGaHBGXm9GaXZGYnEtRiw2JVEldXltbUYnRi9GMkZbckY5RjlGX3VGZW5GZ25Gam5GXG9GW3JGOUY5RltyRjlGOUZbckY5</Equation></Text-field>
+</Input>
+<Output><Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYmLUkjbWlHRiQ2JVEiQkYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JI21vR0YkNi1RKSZBc3NpZ247RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtSSZtZnJhY0dGJDYoLUYjNiYtRlA2KC1GIzYmLUklbXN1cEdGJDYlLUkobWZlbmNlZEdGJDYkLUYjNiYtRlA2KC1GLDYlUSN1MEYnRi9GMi1JI21uR0YkNiRRIjJGJ0Y5LyUubGluZXRoaWNrbmVzc0dRIjFGJy8lK2Rlbm9tYWxpZ25HUSdjZW50ZXJGJy8lKW51bWFsaWduR0Zoby8lKWJldmVsbGVkR0Y9LUY2Ni1RJyZwbHVzO0YnRjlGO0Y+RkBGQkZERkZGSC9GS1EsMC4yMjIyMjIyZW1GJy9GTkZhcC1GUDYoLUYsNiVRJHV5cEYnRi9GMkZfb0Zjb0Zmb0Zpb0ZbcEY5RjktRmBvNiRRIjNGJ0Y5LyUxc3VwZXJzY3JpcHRzaGlmdEdRIjBGJy1GNjYtUTEmSW52aXNpYmxlVGltZXM7RidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSYwLjBlbUYnL0ZORmJxLUZmbjYkLUYjNi8tRjY2LVEqJnVtaW51czA7RidGOUY7Rj5GQEZCRkRGRkZIRmBwRmJwLUZQNigtRiM2Ji1GWTYlLUYsNiVRJGVwc0YnRi9GMkZfb0ZbcUZecS1GZm42JC1GIzYmLUZgbzYkRmVvRjktRjY2LVEoJm1pbnVzO0YnRjlGO0Y+RkBGQkZERkZGSEZgcEZicC1GUDYoRmFyRmVwRmNvRmZvRmlvRltwRjlGOUY5LUZZNiVGZXBGaHBGW3FGY29GZm9GaW9GW3BGXXAtRlA2KC1GIzYoLUYsNiVRJnV4cHlwRidGL0YyRmpyLUYjNiZGX29GXnFGZXBGOUZdcC1GLDYlUSZ1eG15cEYnRi9GMkY5LUZZNiUtRiw2JVEjZHhGJ0YvRjJGX29GW3FGY29GZm9GaW9GW3BGXXAtRlA2KC1GIzYoLUYsNiVRJXV5cHBGJ0YvRjJGanJGaHNGXXBGXG9GOS1GWTYlLUYsNiVRI2R5RidGL0YyRl9vRltxRmNvRmZvRmlvRltwRl1wLUZQNigtRiM2JkZfckZecS1GZm42JC1GIzYmRmhyRmpyLUZQNihGYXJGXG9GY29GZm9GaW9GW3BGOUY5RjktRlk2JUZcb0ZocEZbcUZjb0Zmb0Zpb0ZbcEZqci1GUDYoLUYjNigtRiw2JVEkdXhwRidGL0YyRmpyLUYjNiZGX29GXnFGXG9GOUZdcC1GLDYlUSR1eG1GJ0YvRjJGOUZddEZjb0Zmb0Zpb0ZbcEZqci1GUDYoLUYjNihGZXBGanJGYXZGXXAtRiw2JVEkdXltRidGL0YyRjlGaXRGY29GZm9GaW9GW3BGOUY5RjlGW3VGY29GZm9GaW9GW3BGanItRlA2KC1GIzYmLUZZNiUtRmZuNiQtRiM2JkZqbkZdcC1GUDYoRmp2Rl9vRmNvRmZvRmlvRltwRjlGOUZocEZbcUZecS1GZm42JC1GIzYvRmhxRl51Rl1wRmp1Rl1wRmZ2Rl1wLUZQNigtRiM2JkZfckZecS1GZm42JC1GIzYmRmhyRmpyLUZQNihGYXJGanZGY29GZm9GaW9GW3BGOUY5RjktRlk2JUZqdkZocEZbcUZjb0Zmb0Zpb0ZbcEZqci1GUDYoLUYjNigtRiw2JVEmdXhweW1GJ0YvRjJGanItRiM2JkZfb0ZecUZqdkY5Rl1wLUYsNiVRJnV4bXltRidGL0YyRjlGXXRGY29GZm9GaW9GW3BGanItRlA2KC1GIzYoRlxvRmpyRmB5Rl1wLUYsNiVRJXV5bW1GJ0YvRjJGOUZpdEZjb0Zmb0Zpb0ZbcEY5RjlGOUZbdUZjb0Zmb0Zpb0ZbcEY5Rlt1RmNvRmZvRmlvRltwRjk=">LV9JLFR5cGVzZXR0aW5nRzYkJSpwcm90ZWN0ZWRHSShfc3lzbGliRzYiSSxtcHJpbnRzbGFzaEdGKDYkNyM+SSJCR0YoKiZJI2R5R0YoISIiLCYqKCwmSSN1MEdGKCMiIiIiIiNJJHV5cEdGKEY1IiIkRi9GMCwuKihJJGVwc0dGKEY3RjghIiQsJkY2RjYqJkY8RjZGOEYwRjBGNkYwKiYsKEkmdXhweXBHRihGNkY4ISIjSSZ1eG15cEdGKEY2RjZJI2R4R0YoRkNGNiomLChJJXV5cHBHRihGNkY4RkNGNEY2RjZGL0ZDRjYqKEY8RjdGNEY9LCZGNkY2KiZGPEY2RjRGMEYwRjZGNiomLChJJHV4cEdGKEY2RjRGQ0kkdXhtR0YoRjZGNkZFRkNGMComLChGOEY2RjRGQ0kkdXltR0YoRjZGNkYvRkNGMEY2RjYqKCwmRjRGNUZSRjVGOUYvRjAsLkZJRjBGTEY2RlBGNiooRjxGN0ZSRj0sJkY2RjYqJkY8RjZGUkYwRjBGNkY2KiYsKEkmdXhweW1HRihGNkZSRkNJJnV4bXltR0YoRjZGNkZFRkNGMComLChGNEY2RlJGQ0kldXltbUdGKEY2RjZGL0ZDRjBGNkYwRjY3I0Yu</Equation></Text-field>
+</Output>
+</Group>
+<Group hide-input="false" labelreference="L5" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYpLUkjbWlHRiQ2JVEkZXFuRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkjbW9HRiQ2LVEqJmNvbG9uZXE7RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiw2JVEiQUYnRi9GMi1GNjYtUSIrRidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSwwLjIyMjIyMjJlbUYnL0ZORlYtRiw2JVEiQkYnRi9GMi8lK2V4ZWN1dGFibGVHRj1GOQ==">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYpLUkjbWlHRiQ2JVEkZXFuRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkjbW9HRiQ2LVEqJmNvbG9uZXE7RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0Y9LyUpc3RyZXRjaHlHRj0vJSpzeW1tZXRyaWNHRj0vJShsYXJnZW9wR0Y9LyUubW92YWJsZWxpbWl0c0dGPS8lJ2FjY2VudEdGPS8lJ2xzcGFjZUdRLDAuMjc3Nzc3OGVtRicvJSdyc3BhY2VHRkwtRiw2JVEiQUYnRi9GMi1GNjYtUSIrRidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSwwLjIyMjIyMjJlbUYnL0ZORlYtRiw2JVEiQkYnRi9GMi8lK2V4ZWN1dGFibGVHRj1GOQ==</Equation></Text-field>
+</Input>
+<Output><Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYoLUkjbWlHRiQ2JVEkZXFuRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkjbW9HRiQ2LVEpJkFzc2lnbjtGJy9GM1Enbm9ybWFsRicvJSZmZW5jZUdRJmZhbHNlRicvJSpzZXBhcmF0b3JHRj0vJSlzdHJldGNoeUdGPS8lKnN5bW1ldHJpY0dGPS8lKGxhcmdlb3BHRj0vJS5tb3ZhYmxlbGltaXRzR0Y9LyUnYWNjZW50R0Y9LyUnbHNwYWNlR1EsMC4yNzc3Nzc4ZW1GJy8lJ3JzcGFjZUdGTC1JJm1mcmFjR0YkNigtRiM2Ji1GUDYoLUYjNiYtSSVtc3VwR0YkNiUtSShtZmVuY2VkR0YkNiQtRiM2Ji1GUDYoLUYsNiVRI3UwRidGL0YyLUkjbW5HRiQ2JFEiMkYnRjkvJS5saW5ldGhpY2tuZXNzR1EiMUYnLyUrZGVub21hbGlnbkdRJ2NlbnRlckYnLyUpbnVtYWxpZ25HRmhvLyUpYmV2ZWxsZWRHRj0tRjY2LVEnJnBsdXM7RidGOUY7Rj5GQEZCRkRGRkZIL0ZLUSwwLjIyMjIyMjJlbUYnL0ZORmFwLUZQNigtRiw2JVEkdXhwRidGL0YyRl9vRmNvRmZvRmlvRltwRjlGOS1GYG82JFEiM0YnRjkvJTFzdXBlcnNjcmlwdHNoaWZ0R1EiMEYnLUY2Ni1RMSZJbnZpc2libGVUaW1lcztGJ0Y5RjtGPkZARkJGREZGRkgvRktRJjAuMGVtRicvRk5GYnEtRmZuNiQtRiM2Ly1GNjYtUSomdW1pbnVzMDtGJ0Y5RjtGPkZARkJGREZGRkhGYHBGYnAtRlA2KC1GIzYmLUZZNiUtRiw2JVEkZXBzRidGL0YyRl9vRltxRl5xLUZmbjYkLUYjNiYtRmBvNiRGZW9GOS1GNjYtUSgmbWludXM7RidGOUY7Rj5GQEZCRkRGRkZIRmBwRmJwLUZQNihGYXJGZXBGY29GZm9GaW9GW3BGOUY5RjktRlk2JUZlcEZocEZbcUZjb0Zmb0Zpb0ZbcEZdcC1GUDYoLUYjNigtRiw2JVEldXhwcEYnRi9GMkZqci1GIzYmRl9vRl5xRmVwRjlGXXBGXG9GOS1GWTYlLUYsNiVRI2R4RidGL0YyRl9vRltxRmNvRmZvRmlvRltwRl1wLUZQNigtRiM2KC1GLDYlUSZ1eHB5cEYnRi9GMkZqckZoc0ZdcC1GLDYlUSZ1eHB5bUYnRi9GMkY5LUZZNiUtRiw2JVEjZHlGJ0YvRjJGX29GW3FGY29GZm9GaW9GW3BGXXAtRlA2KC1GIzYmRl9yRl5xLUZmbjYkLUYjNiZGaHJGanItRlA2KEZhckZcb0Zjb0Zmb0Zpb0ZbcEY5RjlGOS1GWTYlRlxvRmhwRltxRmNvRmZvRmlvRltwRmpyLUZQNigtRiM2KEZlcEZqci1GIzYmRl9vRl5xRlxvRjlGXXAtRiw2JVEkdXhtRidGL0YyRjlGanNGY29GZm9GaW9GW3BGanItRlA2KC1GIzYoLUYsNiVRJHV5cEYnRi9GMkZqckZedkZdcC1GLDYlUSR1eW1GJ0YvRjJGOUZpdEZjb0Zmb0Zpb0ZbcEY5RjlGOUZcdEZjb0Zmb0Zpb0ZbcEZqci1GUDYoLUYjNiYtRlk2JS1GZm42JC1GIzYmRmpuRl1wLUZQNihGYHZGX29GY29GZm9GaW9GW3BGOUY5RmhwRltxRl5xLUZmbjYkLUYjNi9GaHFGXnVGXXBGanVGXXBGY3ZGXXAtRlA2KC1GIzYmRl9yRl5xLUZmbjYkLUYjNiZGaHJGanItRlA2KEZhckZgdkZjb0Zmb0Zpb0ZbcEY5RjlGOS1GWTYlRmB2RmhwRltxRmNvRmZvRmlvRltwRmpyLUZQNigtRiM2KEZcb0Zqci1GIzYmRl9vRl5xRmB2RjlGXXAtRiw2JVEldXhtbUYnRi9GMkY5RmpzRmNvRmZvRmlvRltwRmpyLUZQNigtRiM2KC1GLDYlUSZ1eG15cEYnRi9GMkZqckZdeUZdcC1GLDYlUSZ1eG15bUYnRi9GMkY5Rml0RmNvRmZvRmlvRltwRjlGOUY5Rlx0RmNvRmZvRmlvRltwRjlGXHRGY29GZm9GaW9GW3BGXXAtRlA2KC1GIzYmLUZQNigtRiM2Ji1GWTYlLUZmbjYkLUYjNiZGam5GXXAtRlA2KEZndkZfb0Zjb0Zmb0Zpb0ZbcEY5RjlGaHBGW3FGXnEtRmZuNiQtRiM2L0ZocS1GUDYoLUYjNiZGX3JGXnEtRmZuNiQtRiM2JkZockZqci1GUDYoRmFyRmd2RmNvRmZvRmlvRltwRjlGOUY5LUZZNiVGZ3ZGaHBGW3FGY29GZm9GaW9GW3BGXXAtRlA2KC1GIzYoRmN0RmpyLUYjNiZGX29GXnFGZ3ZGOUZdcEZmeUY5RmpzRmNvRmZvRmlvRltwRl1wLUZQNigtRiM2KC1GLDYlUSV1eXBwRidGL0YyRmpyRmBcbEZdcEZcb0Y5Rml0RmNvRmZvRmlvRltwRl1wRl51RmpyRmp1RmpyRmN2RjlGOUY5Rlt1RmNvRmZvRmlvRltwRmpyLUZQNigtRiM2Ji1GWTYlLUZmbjYkLUYjNiZGam5GXXAtRlA2KEZqdkZfb0Zjb0Zmb0Zpb0ZbcEY5RjlGaHBGW3FGXnEtRmZuNiQtRiM2L0ZocUZedUZdcEZqdUZdcEZjdkZdcC1GUDYoLUYjNiZGX3JGXnEtRmZuNiQtRiM2JkZockZqci1GUDYoRmFyRmp2RmNvRmZvRmlvRltwRjlGOUY5LUZZNiVGanZGaHBGW3FGY29GZm9GaW9GW3BGanItRlA2KC1GIzYoRmZ0RmpyLUYjNiZGX29GXnFGanZGOUZdcEZpeUY5RmpzRmNvRmZvRmlvRltwRmpyLUZQNigtRiM2KEZcb0ZqckZpXmxGXXAtRiw2JVEldXltbUYnRi9GMkY5Rml0RmNvRmZvRmlvRltwRjlGOUY5Rlt1RmNvRmZvRmlvRltwRjlGW3VGY29GZm9GaW9GW3BGOQ==">LV9JLFR5cGVzZXR0aW5nRzYkJSpwcm90ZWN0ZWRHSShfc3lzbGliRzYiSSxtcHJpbnRzbGFzaEdGKDYkNyM+SSRlcW5HRigsJiomSSNkeEdGKCEiIiwmKigsJkkjdTBHRigjIiIiIiIjSSR1eHBHRihGNiIiJEYwRjEsLiooSSRlcHNHRihGOEY5ISIkLCZGN0Y3KiZGPUY3RjlGMUYxRjdGMSomLChJJXV4cHBHRihGN0Y5ISIjRjVGN0Y3RjBGREY3KiYsKEkmdXhweXBHRihGN0Y5RkRJJnV4cHltR0YoRjdGN0kjZHlHRihGREY3KihGPUY4RjVGPiwmRjdGNyomRj1GN0Y1RjFGMUY3RjcqJiwoRjlGN0Y1RkRJJHV4bUdGKEY3RjdGMEZERjEqJiwoSSR1eXBHRihGN0Y1RkRJJHV5bUdGKEY3RjdGSUZERjFGN0Y3KigsJkY1RjZGT0Y2RjpGMEYxLC5GSkYxRk1GN0ZQRjcqKEY9RjhGT0Y+LCZGN0Y3KiZGPUY3Rk9GMUYxRjdGNyomLChGNUY3Rk9GREkldXhtbUdGKEY3RjdGMEZERjEqJiwoSSZ1eG15cEdGKEY3Rk9GREkmdXhteW1HRihGN0Y3RklGREYxRjdGMUY3RjcqJkZJRjEsJiooLCZGNUY2RlJGNkY6RklGMSwuKihGPUY4RlJGPiwmRjdGNyomRj1GN0ZSRjFGMUY3RjEqJiwoRkdGN0ZSRkRGaW5GN0Y3RjBGREY3KiYsKEkldXlwcEdGKEY3RlJGREY1RjdGN0ZJRkRGN0ZKRjdGTUYxRlBGMUY3RjcqKCwmRjVGNkZTRjZGOkZJRjEsLkZKRjFGTUY3RlBGNyooRj1GOEZTRj4sJkY3RjcqJkY9RjdGU0YxRjFGN0Y3KiYsKEZIRjdGU0ZERmpuRjdGN0YwRkRGMSomLChGNUY3RlNGREkldXltbUdGKEY3RjdGSUZERjFGN0YxRjdGNzcjRi4=</Equation></Text-field>
+</Output>
+</Group>
+<Group hide-input="false" labelreference="L6" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEld2l0aEYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYmLUYsNiVRKGNvZGVnZW5GJ0YvRjItSSNtb0dGJDYtUSIsRicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0YxLyUpc3RyZXRjaHlHRkUvJSpzeW1tZXRyaWNHRkUvJShsYXJnZW9wR0ZFLyUubW92YWJsZWxpbWl0c0dGRS8lJ2FjY2VudEdGRS8lJ2xzcGFjZUdRJjAuMGVtRicvJSdyc3BhY2VHUSwwLjMzMzMzMzNlbUYnLUYsNiVRIkNGJ0YvRjJGQUZBLUY+Ni1RIjtGJ0ZBRkNGRkZIRkpGTEZORlBGUi9GVlEsMC4yNzc3Nzc4ZW1GJy8lK2V4ZWN1dGFibGVHRkVGQQ==">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEld2l0aEYnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYmLUYsNiVRKGNvZGVnZW5GJ0YvRjItSSNtb0dGJDYtUSIsRicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0YxLyUpc3RyZXRjaHlHRkUvJSpzeW1tZXRyaWNHRkUvJShsYXJnZW9wR0ZFLyUubW92YWJsZWxpbWl0c0dGRS8lJ2FjY2VudEdGRS8lJ2xzcGFjZUdRJjAuMGVtRicvJSdyc3BhY2VHUSwwLjMzMzMzMzNlbUYnLUYsNiVRIkNGJ0YvRjJGQUZBLUY+Ni1RIjtGJ0ZBRkNGRkZIRkpGTEZORlBGUi9GVlEsMC4yNzc3Nzc4ZW1GJy8lK2V4ZWN1dGFibGVHRkVGQQ==</Equation></Text-field>
+</Input>
+<Output><Text-field style="2D Output" layout="Maple Output"><Equation executable="false" style="2D Output" display="LUkobWZlbmNlZEc2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYmLUklbXJvd0dGJDYmLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy8lK2ZvcmVncm91bmRHUShbMCwwLDBdRicvJSlyZWFkb25seUdRJmZhbHNlRicvRjZRJ25vcm1hbEYnRj4vJSVvcGVuR1EnJmxzcWI7RicvJSZjbG9zZUdRJyZyc3FiO0Yn">NyNJIkNHNiI=</Equation></Text-field>
+</Output>
+</Group>
+<Group labelreference="L7" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYmLUYsNiVRJGVxbkYnRi9GMi1JI21vR0YkNi1RIixGJy9GM1Enbm9ybWFsRicvJSZmZW5jZUdRJmZhbHNlRicvJSpzZXBhcmF0b3JHRjEvJSlzdHJldGNoeUdGRS8lKnN5bW1ldHJpY0dGRS8lKGxhcmdlb3BHRkUvJS5tb3ZhYmxlbGltaXRzR0ZFLyUnYWNjZW50R0ZFLyUnbHNwYWNlR1EmMC4wZW1GJy8lJ3JzcGFjZUdRLDAuMzMzMzMzM2VtRictRiw2JVEqb3B0aW1pemVkRidGL0YyRkFGQS1GPjYtUSI7RidGQUZDRkZGSEZKRkxGTkZQRlIvRlZRLDAuMjc3Nzc3OGVtRicvJStleGVjdXRhYmxlR0ZFRkE=">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYmLUYsNiVRJGVxbkYnRi9GMi1JI21vR0YkNi1RIixGJy9GM1Enbm9ybWFsRicvJSZmZW5jZUdRJmZhbHNlRicvJSpzZXBhcmF0b3JHRjEvJSlzdHJldGNoeUdGRS8lKnN5bW1ldHJpY0dGRS8lKGxhcmdlb3BHRkUvJS5tb3ZhYmxlbGltaXRzR0ZFLyUnYWNjZW50R0ZFLyUnbHNwYWNlR1EmMC4wZW1GJy8lJ3JzcGFjZUdRLDAuMzMzMzMzM2VtRictRiw2JVEqb3B0aW1pemVkRidGL0YyRkFGQS1GPjYtUSI7RidGQUZDRkZGSEZKRkxGTkZQRlIvRlZRLDAuMjc3Nzc3OGVtRicvJStleGVjdXRhYmxlR0ZFRkE=</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = 1/dx;
+      t2 = u0+uxp;
+      t7 = eps*eps;
+      t8 = uxp*uxp;
+      t16 = 2.0*uxp;
+      t18 = dx*dx;
+      t19 = 1/t18;
+      t22 = dy*dy;
+      t23 = 1/t22;
+      t25 = u0*u0;
+      t32 = (1.0-eps/u0)/u0/t25*t7;
+      t33 = 2.0*u0;
+      t35 = t19*(uxp-t33+uxm);
+      t37 = t23*(uyp-t33+uym);
+      t40 = u0+uxm;
+      t45 = uxm*uxm;
+      t53 = 2.0*uxm;
+      t62 = 1/dy;
+      t63 = u0+uyp;
+      t68 = uyp*uyp;
+      t76 = 2.0*uyp;
+      t83 = u0+uym;
+      t88 = uym*uym;
+      t96 = 2.0*uym;
+      t105 = ((-(1.0-eps/uxp)/uxp/t8*t7+t19*(uxpp-t16+u0)+t23*(uxpyp-t16+uxpym)
++t32-t35-t37)*t1*t2*t2*t2/8.0-(-t32+t35+t37+(1.0-eps/uxm)/uxm/t45*t7-t19*(u0-
+t53+uxmm)-t23*(uxmyp-t53+uxmym))*t1*t40*t40*t40/8.0)*t1+((-(1.0-eps/uyp)/uyp/
+t68*t7+t19*(uxpyp-t76+uxmyp)+t23*(uypp-t76+u0)+t32-t35-t37)*t62*t63*t63*t63/8.0
+-(-t32+t35+t37+(1.0-eps/uym)/uym/t88*t7-t19*(uxpym-t96+uxmym)-t23*(u0-t96+uymm)
+)*t62*t83*t83*t83/8.0)*t62;
+</Text-field>
+</Output>
+</Group>
+<Group hide-input="false" hide-output="false" labelreference="L23" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYmLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUYsNiVRI2R0RidGL0YyLUkjbW9HRiQ2LVEnJnNkb3Q7RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0ZFLyUpc3RyZXRjaHlHRkUvJSpzeW1tZXRyaWNHRkUvJShsYXJnZW9wR0ZFLyUubW92YWJsZWxpbWl0c0dGRS8lJ2FjY2VudEdGRS8lJ2xzcGFjZUdRJjAuMGVtRicvJSdyc3BhY2VHRlQtRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNictRiw2JVEiQUYnRi9GMi1GPjYtUSIsRidGQUZDL0ZHRjFGSEZKRkxGTkZQRlIvRlZRLDAuMzMzMzMzM2VtRictRiw2JVEldXhtbUYnRi9GMi8lK2V4ZWN1dGFibGVHRkVGQUZBRltvLUYsNiVRKm9wdGltaXplZEYnRi9GMkZkb0ZBRkFGZG9GQQ==">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYmLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUYsNiVRI2R0RidGL0YyLUkjbW9HRiQ2LVEnJnNkb3Q7RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0ZFLyUpc3RyZXRjaHlHRkUvJSpzeW1tZXRyaWNHRkUvJShsYXJnZW9wR0ZFLyUubW92YWJsZWxpbWl0c0dGRS8lJ2FjY2VudEdGRS8lJ2xzcGFjZUdRJjAuMGVtRicvJSdyc3BhY2VHRlQtRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNictRiw2JVEiQUYnRi9GMi1GPjYtUSIsRidGQUZDL0ZHRjFGSEZKRkxGTkZQRlIvRlZRLDAuMzMzMzMzM2VtRictRiw2JVEldXhtbUYnRi9GMi8lK2V4ZWN1dGFibGVHRkVGQUZBRltvLUYsNiVRKm9wdGltaXplZEYnRi9GMkZkb0ZBRkFGZG9GQQ==</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = dx*dx;
+      t2 = t1*t1;
+      t5 = u0+uxm;
+      t9 = t5*t5*t5/t2*dt/8.0;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L25" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2I1EhRictRiM2JS1GLDYlUSJDRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkobWZlbmNlZEdGJDYkLUYjNiktRiw2JVEjZHRGJ0Y0RjctSSNtb0dGJDYtUScmc2RvdDtGJy9GOFEnbm9ybWFsRicvJSZmZW5jZUdRJmZhbHNlRicvJSpzZXBhcmF0b3JHRkovJSlzdHJldGNoeUdGSi8lKnN5bW1ldHJpY0dGSi8lKGxhcmdlb3BHRkovJS5tb3ZhYmxlbGltaXRzR0ZKLyUnYWNjZW50R0ZKLyUnbHNwYWNlR1EmMC4wZW1GJy8lJ3JzcGFjZUdGWS1GLDYlUSVkaWZmRidGNEY3LUY7NiQtRiM2Ji1GLDYlUSJBRidGNEY3LUZDNi1RIixGJ0ZGRkgvRkxGNkZNRk9GUUZTRlVGVy9GZW5RLDAuMzMzMzMzM2VtRictRiw2JVEkdXhtRidGNEY3RkZGRkZgby1GLDYlUSpvcHRpbWl6ZWRGJ0Y0RjdGRkZGRkZGKy8lK2V4ZWN1dGFibGVHRkpGRg==">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2I1EhRictRiM2JS1GLDYlUSJDRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkobWZlbmNlZEdGJDYkLUYjNiktRiw2JVEjZHRGJ0Y0RjctSSNtb0dGJDYtUScmc2RvdDtGJy9GOFEnbm9ybWFsRicvJSZmZW5jZUdRJmZhbHNlRicvJSpzZXBhcmF0b3JHRkovJSlzdHJldGNoeUdGSi8lKnN5bW1ldHJpY0dGSi8lKGxhcmdlb3BHRkovJS5tb3ZhYmxlbGltaXRzR0ZKLyUnYWNjZW50R0ZKLyUnbHNwYWNlR1EmMC4wZW1GJy8lJ3JzcGFjZUdGWS1GLDYlUSVkaWZmRidGNEY3LUY7NiQtRiM2Ji1GLDYlUSJBRidGNEY3LUZDNi1RIixGJ0ZGRkgvRkxGNkZNRk9GUUZTRlVGVy9GZW5RLDAuMzMzMzMzM2VtRictRiw2JVEkdXhtRidGNEY3RkZGRkZgby1GLDYlUSpvcHRpbWl6ZWRGJ0Y0RjdGRkZGRkZGKy8lK2V4ZWN1dGFibGVHRkpGRg==</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = 1/dx;
+      t3 = u0+uxp;
+      t7 = dx*dx;
+      t11 = u0+uxm;
+      t12 = t11*t11/4.0;
+      t14 = eps*eps;
+      t15 = u0*u0;
+      t23 = 2.0*u0;
+      t25 = 1/t7;
+      t28 = dy*dy;
+      t29 = 1/t28;
+      t31 = uxm*uxm;
+      t37 = 1.0-eps/uxm;
+      t39 = 2.0*uxm;
+      t51 = t31*t31;
+      t64 = (-1/dx/t7*t3*t3*t3/8.0-3.0/2.0*(-(1.0-eps/u0)/u0/t15*t14+t25*(uxp-
+t23+uxm)+t29*(uyp-t23+uym)+t37/uxm/t31*t14-t25*(u0-t39+uxmm)-t29*(uxmyp-t39+
+uxmym))*t1*t12-(3.0*t25-3.0*t37/t51*t14+1/uxm/t51*eps*t14+2.0*t29)*t1*t11*t12/
+2.0)*t1*dt;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L22" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYtLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUkjbW5HRiQ2JFEiMUYnRj4tRjs2LVEiK0YnRj5GQEZDRkVGR0ZJRktGTS9GUFEsMC4yMjIyMjIyZW1GJy9GU0ZmbkY6LUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQUYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEjdTBGJ0YvRjJGPkY+RmhvLUYsNiVRKm9wdGltaXplZEYnRi9GMkY+Rj4tRiw2I1EhRicvJStleGVjdXRhYmxlR0ZCRj4=">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYtLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUkjbW5HRiQ2JFEiMUYnRj4tRjs2LVEiK0YnRj5GQEZDRkVGR0ZJRktGTS9GUFEsMC4yMjIyMjIyZW1GJy9GU0ZmbkY6LUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQUYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEjdTBGJ0YvRjJGPkY+RmhvLUYsNiVRKm9wdGltaXplZEYnRi9GMkY+Rj4tRiw2I1EhRicvJStleGVjdXRhYmxlR0ZCRj4=</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = 1/dx;
+      t3 = u0+uxp;
+      t4 = t3*t3/4.0;
+      t6 = eps*eps;
+      t7 = uxp*uxp;
+      t15 = 2.0*uxp;
+      t17 = dx*dx;
+      t18 = 1/t17;
+      t21 = dy*dy;
+      t22 = 1/t21;
+      t24 = u0*u0;
+      t30 = 1.0-eps/u0;
+      t31 = t30/u0/t24*t6;
+      t32 = 2.0*u0;
+      t34 = t18*(uxp-t32+uxm);
+      t36 = t22*(uyp-t32+uym);
+      t44 = t24*t24;
+      t54 = 3.0*t18-3.0*t30/t44*t6+1/u0/t44*eps*t6+2.0*t22;
+      t56 = u0+uxm;
+      t57 = t56*t56/4.0;
+      t59 = uxm*uxm;
+      t67 = 2.0*uxm;
+      t81 = 1.0+(3.0/2.0*(-(1.0-eps/uxp)/uxp/t7*t6+t18*(uxpp-t15+u0)+t22*(uxpyp
+-t15+uxpym)+t31-t34-t36)*t1*t4+t54*t1*t3*t4/2.0-3.0/2.0*(-t31+t34+t36+(1.0-eps/
+uxm)/uxm/t59*t6-t18*(u0-t67+uxmm)-t22*(uxmyp-t67+uxmym))*t1*t57+t54*t1*t56*t57/
+2.0)*t1*dt;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L26" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQUYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEkdXhwRidGL0YyRj5GPkZeby1GLDYlUSpvcHRpbWl6ZWRGJ0YvRjJGPkY+LUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGQkY+">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQUYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEkdXhwRidGL0YyRj5GPkZeby1GLDYlUSpvcHRpbWl6ZWRGJ0YvRjJGPkY+LUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGQkY+</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = 1/dx;
+      t3 = u0+uxp;
+      t4 = t3*t3/4.0;
+      t6 = eps*eps;
+      t7 = uxp*uxp;
+      t13 = 1.0-eps/uxp;
+      t15 = 2.0*uxp;
+      t17 = dx*dx;
+      t18 = 1/t17;
+      t21 = dy*dy;
+      t22 = 1/t21;
+      t24 = u0*u0;
+      t32 = 2.0*u0;
+      t43 = t7*t7;
+      t56 = u0+uxm;
+      t64 = (3.0/2.0*(-t13/uxp/t7*t6+t18*(uxpp-t15+u0)+t22*(uxpyp-t15+uxpym)+(
+1.0-eps/u0)/u0/t24*t6-t18*(uxp-t32+uxm)-t22*(uyp-t32+uym))*t1*t4+(3.0*t13/t43*
+t6-1/uxp/t43*eps*t6-3.0*t18-2.0*t22)*t1*t3*t4/2.0-1/dx/t17*t56*t56*t56/8.0)*t1*
+dt;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L24" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQUYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEldXhwcEYnRi9GMkY+Rj5GXm8tRiw2JVEqb3B0aW1pemVkRidGL0YyRj5GPi1GLDYjUSFGJy8lK2V4ZWN1dGFibGVHRkJGPg==">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQUYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEldXhwcEYnRi9GMkY+Rj5GXm8tRiw2JVEqb3B0aW1pemVkRidGL0YyRj5GPi1GLDYjUSFGJy8lK2V4ZWN1dGFibGVHRkJGPg==</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = dx*dx;
+      t2 = t1*t1;
+      t5 = u0+uxp;
+      t9 = t5*t5*t5/t2*dt/8.0;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L28" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2I1EhRictRiM2JS1GLDYlUSJDRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkobWZlbmNlZEdGJDYkLUYjNiktRiw2JVEjZHRGJ0Y0RjctSSNtb0dGJDYtUScmc2RvdDtGJy9GOFEnbm9ybWFsRicvJSZmZW5jZUdRJmZhbHNlRicvJSpzZXBhcmF0b3JHRkovJSlzdHJldGNoeUdGSi8lKnN5bW1ldHJpY0dGSi8lKGxhcmdlb3BHRkovJS5tb3ZhYmxlbGltaXRzR0ZKLyUnYWNjZW50R0ZKLyUnbHNwYWNlR1EmMC4wZW1GJy8lJ3JzcGFjZUdGWS1GLDYlUSVkaWZmRidGNEY3LUY7NiQtRiM2Ji1GLDYlUSJCRidGNEY3LUZDNi1RIixGJ0ZGRkgvRkxGNkZNRk9GUUZTRlVGVy9GZW5RLDAuMzMzMzMzM2VtRictRiw2JVEldXltbUYnRjRGN0ZGRkZGYG8tRiw2JVEqb3B0aW1pemVkRidGNEY3RkZGRkZGRisvJStleGVjdXRhYmxlR0ZKRkY=">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2I1EhRictRiM2JS1GLDYlUSJDRicvJSdpdGFsaWNHUSV0cnVlRicvJSxtYXRodmFyaWFudEdRJ2l0YWxpY0YnLUkobWZlbmNlZEdGJDYkLUYjNiktRiw2JVEjZHRGJ0Y0RjctSSNtb0dGJDYtUScmc2RvdDtGJy9GOFEnbm9ybWFsRicvJSZmZW5jZUdRJmZhbHNlRicvJSpzZXBhcmF0b3JHRkovJSlzdHJldGNoeUdGSi8lKnN5bW1ldHJpY0dGSi8lKGxhcmdlb3BHRkovJS5tb3ZhYmxlbGltaXRzR0ZKLyUnYWNjZW50R0ZKLyUnbHNwYWNlR1EmMC4wZW1GJy8lJ3JzcGFjZUdGWS1GLDYlUSVkaWZmRidGNEY3LUY7NiQtRiM2Ji1GLDYlUSJCRidGNEY3LUZDNi1RIixGJ0ZGRkgvRkxGNkZNRk9GUUZTRlVGVy9GZW5RLDAuMzMzMzMzM2VtRictRiw2JVEldXltbUYnRjRGN0ZGRkZGYG8tRiw2JVEqb3B0aW1pemVkRidGNEY3RkZGRkZGRisvJStleGVjdXRhYmxlR0ZKRkY=</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = dy*dy;
+      t2 = t1*t1;
+      t5 = u0+uym;
+      t9 = t5*t5*t5/t2*dt/8.0;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L27" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYpLUYsNiVRI2R0RidGL0YyLUkjbW9HRiQ2LVEnJnNkb3Q7RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0ZFLyUpc3RyZXRjaHlHRkUvJSpzeW1tZXRyaWNHRkUvJShsYXJnZW9wR0ZFLyUubW92YWJsZWxpbWl0c0dGRS8lJ2FjY2VudEdGRS8lJ2xzcGFjZUdRJjAuMGVtRicvJSdyc3BhY2VHRlQtRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GPjYtUSIsRidGQUZDL0ZHRjFGSEZKRkxGTkZQRlIvRlZRLDAuMzMzMzMzM2VtRictRiw2JVEkdXltRidGL0YyRkFGQUZbby1GLDYlUSpvcHRpbWl6ZWRGJ0YvRjJGQUZBLUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGRUZB">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYpLUYsNiVRI2R0RidGL0YyLUkjbW9HRiQ2LVEnJnNkb3Q7RicvRjNRJ25vcm1hbEYnLyUmZmVuY2VHUSZmYWxzZUYnLyUqc2VwYXJhdG9yR0ZFLyUpc3RyZXRjaHlHRkUvJSpzeW1tZXRyaWNHRkUvJShsYXJnZW9wR0ZFLyUubW92YWJsZWxpbWl0c0dGRS8lJ2FjY2VudEdGRS8lJ2xzcGFjZUdRJjAuMGVtRicvJSdyc3BhY2VHRlQtRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GPjYtUSIsRidGQUZDL0ZHRjFGSEZKRkxGTkZQRlIvRlZRLDAuMzMzMzMzM2VtRictRiw2JVEkdXltRidGL0YyRkFGQUZbby1GLDYlUSpvcHRpbWl6ZWRGJ0YvRjJGQUZBLUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGRUZB</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = 1/dy;
+      t3 = u0+uyp;
+      t7 = dy*dy;
+      t11 = u0+uym;
+      t12 = t11*t11/4.0;
+      t14 = eps*eps;
+      t15 = u0*u0;
+      t23 = 2.0*u0;
+      t25 = dx*dx;
+      t26 = 1/t25;
+      t29 = 1/t7;
+      t31 = uym*uym;
+      t37 = 1.0-eps/uym;
+      t39 = 2.0*uym;
+      t51 = t31*t31;
+      t64 = (-1/dy/t7*t3*t3*t3/8.0-3.0/2.0*(-(1.0-eps/u0)/u0/t15*t14+t26*(uxp-
+t23+uxm)+t29*(uyp-t23+uym)+t37/uym/t31*t14-t26*(uxpym-t39+uxmym)-t29*(u0-t39+
+uymm))*t1*t12-(3.0*t29-3.0*t37/t51*t14+1/uym/t51*eps*t14+2.0*t26)*t1*t11*t12/
+2.0)*t1*dt;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L20" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYtLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUkjbW5HRiQ2JFEiMUYnRj4tRjs2LVEiK0YnRj5GQEZDRkVGR0ZJRktGTS9GUFEsMC4yMjIyMjIyZW1GJy9GU0ZmbkY6LUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEjdTBGJ0YvRjJGPkY+RmhvLUYsNiVRKm9wdGltaXplZEYnRi9GMkY+Rj4tRiw2I1EhRicvJStleGVjdXRhYmxlR0ZCRj4=">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYtLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUkjbW5HRiQ2JFEiMUYnRj4tRjs2LVEiK0YnRj5GQEZDRkVGR0ZJRktGTS9GUFEsMC4yMjIyMjIyZW1GJy9GU0ZmbkY6LUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEjdTBGJ0YvRjJGPkY+RmhvLUYsNiVRKm9wdGltaXplZEYnRi9GMkY+Rj4tRiw2I1EhRicvJStleGVjdXRhYmxlR0ZCRj4=</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = 1/dy;
+      t3 = u0+uyp;
+      t4 = t3*t3/4.0;
+      t6 = eps*eps;
+      t7 = uyp*uyp;
+      t15 = 2.0*uyp;
+      t17 = dx*dx;
+      t18 = 1/t17;
+      t21 = dy*dy;
+      t22 = 1/t21;
+      t24 = u0*u0;
+      t30 = 1.0-eps/u0;
+      t31 = t30/u0/t24*t6;
+      t32 = 2.0*u0;
+      t34 = t18*(uxp-t32+uxm);
+      t36 = t22*(uyp-t32+uym);
+      t44 = t24*t24;
+      t54 = 3.0*t22-3.0*t30/t44*t6+1/u0/t44*eps*t6+2.0*t18;
+      t56 = u0+uym;
+      t57 = t56*t56/4.0;
+      t59 = uym*uym;
+      t67 = 2.0*uym;
+      t81 = 1.0+(3.0/2.0*(-(1.0-eps/uyp)/uyp/t7*t6+t18*(uxpyp-t15+uxmyp)+t22*(
+uypp-t15+u0)+t31-t34-t36)*t1*t4+t54*t1*t3*t4/2.0-3.0/2.0*(-t31+t34+t36+(1.0-eps
+/uym)/uym/t59*t6-t18*(uxpym-t67+uxmym)-t22*(u0-t67+uymm))*t1*t57+t54*t1*t56*t57
+/2.0)*t1*dt;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L19" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEkdXlwRidGL0YyRj5GPkZeby1GLDYlUSpvcHRpbWl6ZWRGJ0YvRjJGPkY+LUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGQkY+">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEkdXlwRidGL0YyRj5GPkZeby1GLDYlUSpvcHRpbWl6ZWRGJ0YvRjJGPkY+LUYsNiNRIUYnLyUrZXhlY3V0YWJsZUdGQkY+</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = 1/dy;
+      t3 = u0+uyp;
+      t4 = t3*t3/4.0;
+      t6 = eps*eps;
+      t7 = uyp*uyp;
+      t13 = 1.0-eps/uyp;
+      t15 = 2.0*uyp;
+      t17 = dx*dx;
+      t18 = 1/t17;
+      t21 = dy*dy;
+      t22 = 1/t21;
+      t24 = u0*u0;
+      t32 = 2.0*u0;
+      t43 = t7*t7;
+      t56 = u0+uym;
+      t64 = (3.0/2.0*(-t13/uyp/t7*t6+t18*(uxpyp-t15+uxmyp)+t22*(uypp-t15+u0)+(
+1.0-eps/u0)/u0/t24*t6-t18*(uxp-t32+uxm)-t22*(uyp-t32+uym))*t1*t4+(3.0*t13/t43*
+t6-1/uyp/t43*eps*t6-2.0*t18-3.0*t22)*t1*t3*t4/2.0-1/dy/t21*t56*t56*t56/8.0)*t1*
+dt;
+</Text-field>
+</Output>
+</Group>
+<Group hide-output="false" labelreference="L21" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEldXlwcEYnRi9GMkY+Rj5GXm8tRiw2JVEqb3B0aW1pemVkRidGL0YyRj5GPi1GLDYjUSFGJy8lK2V4ZWN1dGFibGVHRkJGPg==">LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYnLUkjbWlHRiQ2JVEiQ0YnLyUnaXRhbGljR1EldHJ1ZUYnLyUsbWF0aHZhcmlhbnRHUSdpdGFsaWNGJy1JKG1mZW5jZWRHRiQ2JC1GIzYqLUkjbW9HRiQ2LVEifkYnL0YzUSdub3JtYWxGJy8lJmZlbmNlR1EmZmFsc2VGJy8lKnNlcGFyYXRvckdGQi8lKXN0cmV0Y2h5R0ZCLyUqc3ltbWV0cmljR0ZCLyUobGFyZ2VvcEdGQi8lLm1vdmFibGVsaW1pdHNHRkIvJSdhY2NlbnRHRkIvJSdsc3BhY2VHUSYwLjBlbUYnLyUncnNwYWNlR0ZRLUYsNiVRI2R0RidGL0YyLUY7Ni1RJyZzZG90O0YnRj5GQEZDRkVGR0ZJRktGTUZPRlItRiw2JVElZGlmZkYnRi9GMi1GNjYkLUYjNiYtRiw2JVEiQkYnRi9GMi1GOzYtUSIsRidGPkZAL0ZERjFGRUZHRklGS0ZNRk8vRlNRLDAuMzMzMzMzM2VtRictRiw2JVEldXlwcEYnRi9GMkY+Rj5GXm8tRiw2JVEqb3B0aW1pemVkRidGL0YyRj5GPi1GLDYjUSFGJy8lK2V4ZWN1dGFibGVHRkJGPg==</Equation></Text-field>
+</Input>
+<Output><Text-field style="Line Printed Output" layout="Line Printed Output">      t1 = dy*dy;
+      t2 = t1*t1;
+      t5 = u0+uyp;
+      t9 = t5*t5*t5/t2*dt/8.0;
+</Text-field>
+</Output>
+</Group>
+<Group labelreference="L8" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal"><Equation executable="true" style="2D Input" input-equation="" display="LUklbXJvd0c2Iy9JK21vZHVsZW5hbWVHNiJJLFR5cGVzZXR0aW5nR0koX3N5c2xpYkdGJzYlLUkjbWlHRiQ2I1EhRicvJStleGVjdXRhYmxlR1EmZmFsc2VGJy8lLG1hdGh2YXJpYW50R1Enbm9ybWFsRic=">JSFH</Equation></Text-field>
+</Input>
+</Group>
+</Worksheet>
